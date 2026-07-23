@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/Threejs/', // Nombre de tu repo
+  // No pongas 'base: /Threejs/' ni './'
   build: {
     outDir: 'dist',
   },
